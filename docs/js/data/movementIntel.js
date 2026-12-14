@@ -51,7 +51,6 @@ export const MOVEMENT_INTEL = {
     cue: "Tuck your chin tightly to your chest and peel your spine downward ONE vertebra at a time (neck, upper back, mid-back, lower back) over a slow 5-second count. Pause 2s at the bottom stretch, then tuck your tailbone under and stack each vertebra back up in reverse order.",
     safety: "Keep weight ultra-light (never exceed 15–20 lbs)—this is a slow connective-tissue mobility drill, not a heavy deadlift. Stop immediately if you feel sharp pinching rather than a smooth muscular stretch."
   },
-
   "41\" Loop Band Jefferson Curl": {
     type: "Isolation",
     contraction: "Eccentric",
@@ -60,7 +59,6 @@ export const MOVEMENT_INTEL = {
     cue: "Tuck chin to chest and roll down one spinal segment at a time over 5 seconds as band tension decreases, then tuck your pelvis and unroll vertebra by vertebra against ascending band resistance.",
     safety: "Use only a light band (Blue or Green) so top-end tension never yanks your shoulders or compresses your lumbar spine."
   },
-
   "DB / Low-Anchor Oblique Side Bend (Controlled)": {
     type: "Isolation",
     contraction: "Balanced",
@@ -108,6 +106,22 @@ export const MOVEMENT_INTEL = {
     setup: "Pulley set above head height. Stand sideways in athletic stance holding handle with both hands.",
     cue: "Pivot rear foot and drive handle across body down toward opposite knee using core torque. Return controlled.",
     safety: "Initiate movement from thoracic and hip rotation, not by yanking with your arms."
+  },
+  "Bravo Dual-Cable Chest Press": {
+    type: "Compound",
+    contraction: "Balanced",
+    muscles: "[COMPOUND // HEAVY 6–10r] Pectoralis Major, Anterior Deltoids & Triceps",
+    setup: "Set both Bravo cable pulleys to mid-chest height (or roll an adjustable bench into the center of the Bravo tower). Step forward into a staggered athletic stance (or brace firmly against the bench) with handles held just outside your chest.",
+    cue: "Brace your core and keep shoulder blades tucked down and back. Press both handles forward and slightly inward until arms reach full extension without locking elbows harshly, pause 1s, and control the return over 3 seconds.",
+    safety: "Keep wrists stacked directly behind your knuckles and avoid letting the cables pull your elbows behind your torso at the bottom."
+  },
+  "Bravo Single-Arm Cable Chest Press": {
+    type: "Compound",
+    contraction: "Balanced",
+    muscles: "[COMPOUND // UNILATERAL 8–10r/side] Pectoralis Major, Anterior Deltoids, Triceps & Anti-Rotation Core",
+    setup: "Set a single Bravo pulley to mid-chest height. Stand facing away from the column in a staggered stance (opposite foot forward) with your working hand holding the handle at chest level and core braced tight.",
+    cue: "Press the handle straight forward and slightly across your midline to full arm extension while locking your ribcage and hips completely square against the rotational cable pull. Control the return over 3 seconds.",
+    safety: "Do not let your working shoulder roll forward at lockout or allow your torso to twist backward during the eccentric."
   },
   "Bravo Dual-Cable Face Pulls": {
     type: "Isolation",
@@ -221,13 +235,21 @@ export const MOVEMENT_INTEL = {
     cue: "Continuous rhythmic pump: 1s down, 1s up with zero rest at top or bottom. Flush quads with oxygenated blood.",
     safety: "NEVER lock out knees at top. Stop immediately if any patellar tracking strain occurs."
   },
-  "Cybex Eagle Converging Chest Press": {
+  "Cybex Eagle Seated Row (Chest Supported)": {
     type: "Compound",
     contraction: "Balanced",
-    muscles: "Sternal Pectorals, Anterior Deltoids & Triceps Brachii",
-    setup: "Adjust seat height so handles align with mid-nipple line. Plant feet firmly.",
-    cue: "Press forward smoothly as handles converge. Exhale at lockout, control return.",
-    safety: "Keep wrists neutral and shoulders back; do not let anterior delts roll forward."
+    muscles: "[COMPOUND // HEAVY 6–10r] Mid-Back (Rhomboids & Mid-Traps), Latissimus Dorsi, Rear Delts & Biceps",
+    setup: "Adjust the chest pad depth so you can reach the handles with straight arms and a slight scapular stretch, and set the seat height so the handles align with your lower sternum / upper abdomen. Plant feet flat on the footrests and press your chest firmly into the pad.",
+    cue: "Keep your chest glued to the pad and shoulders depressed away from your ears. Drive your elbows straight back past your ribs until your hands reach your mid-torso, squeeze your shoulder blades together for 1 full second, then resist over a 3-second return.",
+    safety: "Do not peel your chest off the pad or hyperextend your lower back to yank the weight stack."
+  },
+  "Cybex Eagle Single-Arm Iso-Lateral Seated Row": {
+    type: "Compound",
+    contraction: "Balanced",
+    muscles: "[COMPOUND // UNILATERAL 8–10r/side] Mid-Back, Lats, Rear Delts & Anti-Rotation Trunk",
+    setup: "Set seat height so handles align with your lower sternum and adjust the chest pad so your torso stays braced. Grip one handle with your working hand and brace your free hand lightly on the frame or chest pad.",
+    cue: "Drive your working elbow straight back along your side without letting your torso twist off the pad. Pause 1 second at full scapular retraction, then control the return over 3 seconds. Complete all reps on one side before switching.",
+    safety: "Keep both shoulders square to the chest pad throughout—do not rotate your ribcage to gain extra range of motion."
   },
   "Cybex Eagle High Row (Chest Supported)": {
     type: "Compound",
@@ -280,10 +302,10 @@ export const MOVEMENT_INTEL = {
   "Cybex Eagle Rear Delt Fly": {
     type: "Isolation",
     contraction: "Balanced",
-    muscles: "Posterior Deltoids, Rhomboids & Mid-Traps",
-    setup: "Sit facing machine with chest on pad. Handles at shoulder height.",
-    cue: "Pull arms wide and back in an arc, focusing on the back of the shoulders. Squeeze 1s.",
-    safety: "Keep elbows slightly bent and traps relaxed."
+    muscles: "[ISOLATION // STRICT 12–20r] Posterior Deltoids, Rhomboids & Mid-Trapezius",
+    setup: "Set the fly arms all the way back to the rear-delt starting position and adjust the seat height so the handles align directly with your shoulder joints. Sit facing forward with your chest pressed firmly against the chest pad and grip the handles with a neutral or pronated (palms-down) grip.",
+    cue: "Keep your chest glued to the pad and elbows softly bent. Sweep both arms outward and backward in a wide horizontal arc until they align with your torso, squeezing your rear delts for 1 full second before a controlled 3-second return.",
+    safety: "Depress your shoulder blades away from your ears and avoid shrugging or peeling your chest off the pad to heave the weight."
   },
   "Cybex Eagle Seated Abdominal Crunch": {
     type: "Isolation",
@@ -492,22 +514,6 @@ export const MOVEMENT_INTEL = {
     setup: "Set the knee pads to the outside of your knees, sit on the front third of the seat, and hinge your torso forward 30°–45° while gripping the front handles.",
     cue: "Drive both knees outward against the pads using your upper glutes, hold the outer contraction for 1 full second, and resist the 3-second return.",
     safety: "Keep your spine flat during the forward hinge—do not round your lower back to reach the front handles."
-  },
-  "Cybex Eagle Single-Arm Iso-Lateral Chest Press": {
-    type: "Compound",
-    contraction: "Balanced",
-    muscles: "Pectoralis Major, Anterior Deltoid & Core Anti-Rotation",
-    setup: "Set seat height so handles align with mid-chest. Grip one handle with your working hand and brace your non-working hand firmly against the machine frame.",
-    cue: "Press the single independent lever arm forward along its converging arc to full extension without letting your opposite shoulder lift off the backrest.",
-    safety: "Keep both shoulder blades pinned flat to the backrest; stop if your torso twists toward the pressing arm."
-  },
-  "Cybex Eagle Single-Arm Iso-Lateral High Row": {
-    type: "Compound",
-    contraction: "Balanced",
-    muscles: "Latissimus Dorsi, Rhomboids & Core Anti-Rotation",
-    setup: "Adjust seat and chest pad snugly against your sternum. Grip one independent lever handle and brace your opposite hand on the front frame.",
-    cue: "Pull the single handle back into your hip pocket, driving your elbow past your ribs for a 1-second lat squeeze before controlling the 3-second stretch.",
-    safety: "Keep chest pinned squarely against the support pad—do not rotate your ribcage to pull extra weight."
   },
   "Bravo Behind-the-Back Cable Shrug": {
     type: "Isolation",
@@ -1093,12 +1099,6 @@ export const MOVEMENT_INTEL = {
     cue: "Pull toes and forefeet hard toward shins, flex anterior tibialis for 1s pause at peak, then lower controlled.",
     safety: "Keep knees locked straight. Pump anterior shins to buffer patellar load."
   },
-
-  // -------------------------------------------------------------
-  // BAND RESISTANCE BIOMECHANICAL CUES & SETUP INTEL
-  // -------------------------------------------------------------
-
-  // --- SQUATS & LOWER BODY COMPOUND ---
   "Mini-Band Tension Squat": {
     type: "Compound",
     contraction: "Balanced",
@@ -1211,8 +1211,6 @@ export const MOVEMENT_INTEL = {
     cue: "With heel planted and knee slightly bent (20°), squeeze the quad hard for 1s to straighten the knee for 20 rhythmic reps.",
     safety: "Control the return so the band doesn't yank your knee forward; avoid hyperextending past straight."
   },
-
-  // --- PRESSES & UPPER BODY PUSH ---
   "Banded Floor Press (Back-Looped)": {
     type: "Compound",
     contraction: "Balanced",
@@ -1301,8 +1299,6 @@ export const MOVEMENT_INTEL = {
     cue: "Lower top of head toward the floor slightly in front of your hands on a diagonal vector. Push through shoulders back into high hip pike.",
     safety: "Keep wrists aligned with forearms. Keep core locked tight so lower back does not sag."
   },
-
-  // --- PULLS & UPPER BODY ROW ---
   "High Door-Anchor Band High Row": {
     type: "Compound",
     contraction: "Balanced",
@@ -1407,8 +1403,6 @@ export const MOVEMENT_INTEL = {
     cue: "Maintain gentle outward wrist tension on the band while lifting arms into a Y, T, and W pattern, holding each top squeeze for 1 second.",
     safety: "Keep neck neutral looking at the mat and pull shoulder blades down toward back pockets (never shrug toward ears)."
   },
-
-  // --- HIPS, LOCOMOTION & POSTERIOR CHAIN ---
   "Mini-Band Lateral Monster Walk": {
     type: "Isolation",
     contraction: "Balanced",
@@ -1481,8 +1475,6 @@ export const MOVEMENT_INTEL = {
     cue: "Take slow, small cross-lateral steps forward and backward while pressing outward against the band.",
     safety: "Keep back flat as a tabletop and knees barely grazing the floor."
   },
-
-  // --- CORE & TRUNK ARMOR ---
   "Banded Pallof Press": {
     type: "Isolation",
     contraction: "Balanced",
@@ -1595,8 +1587,6 @@ export const MOVEMENT_INTEL = {
     cue: "Lift head and shoulders just 1–2 inches off the floor as a single rigid block (hinging at the thoracic sternum), hold 5–8 seconds, and lower.",
     safety: "Do not flatten or press your lower back into the floor—preserve the natural lumbar curve over your hands."
   },
-
-  // --- CARDIO, CONDITIONING & METCON BAND PLACEMENT ---
   "Banded High-Knee March (Zone 2 Cadence)": {
     type: "Compound",
     contraction: "Concentric",
@@ -1677,8 +1667,6 @@ export const MOVEMENT_INTEL = {
     cue: "Grab the center/opposite side of the loop band and drive your elbow straight back past your ribs, pausing 1 full second at peak lat contraction.",
     safety: "Do not let the band pull your torso into rotation. Keep the support forearm pressed hard into your quad to offload the lumbar spine."
   },
-
-  // --- BROOMSTICK / DOWEL BARBELL DEADLIFTS (41" LOOPS) ---
   "41\" Loop Band Broomstick Standard Deadlift": {
     type: "Compound",
     contraction: "Balanced",
@@ -1695,8 +1683,6 @@ export const MOVEMENT_INTEL = {
     cue: "Keeping your knee angle frozen, push your hips straight back as far as possible while lowering the stick down your shins until your hamstrings reach peak stretch, then snap hips forward.",
     safety: "Keep hands positioned right against the band loops to prevent snapping a hollow broomstick. Never let your lower back round at the bottom—stop the descent as soon as your hips stop moving backward."
   },
-
-  // --- USER GUIDE ADDITIONS (41" LOOPS & DOOR-ANCHOR TUBES) ---
   "41\" Loop Band Squat-to-Press Thruster": {
     type: "Compound",
     contraction: "Balanced",
@@ -1881,8 +1867,6 @@ export const MOVEMENT_INTEL = {
     cue: "Stay light on the balls of your feet and throw continuous crisp jabs and crosses against outward/forward band tension at a steady Zone 2 pace.",
     safety: "Keep shoulders down away from your ears and snap punches straight back to guard."
   },
-
-  // --- MINI-BAND GUIDE: UPPER BODY & SHOULDERS ---
   "Mini-Band Lateral Arm Extension": {
     type: "Isolation",
     contraction: "Balanced",
@@ -1915,8 +1899,6 @@ export const MOVEMENT_INTEL = {
     cue: "Keeping elbows tucked tight to your sides, press forearms outward against the band's resistance (external rotation/abduction) through the tri-set sequence with minimal rest.",
     safety: "Use a light tension level so your traps do not take over; keep elbows pinned to your ribs throughout."
   },
-
-  // --- MINI-BAND GUIDE: LOWER BODY & HIPS ---
   "Mini-Band Standing Hip Abduction": {
     type: "Isolation",
     contraction: "Balanced",
@@ -1949,8 +1931,6 @@ export const MOVEMENT_INTEL = {
     cue: "Take a wide lateral step to the right against the band and sit your hips back into a single-leg side squat while keeping the trailing left leg straight. Push off the right heel to return to start.",
     safety: "Keep your stepping foot pointed straight ahead and track your knee directly over your second toe—never let the band pull your knee inward."
   },
-
-  // --- MINI-BAND GUIDE: CORE & PLANK WORK ---
   "Mini-Band Flutter Kicks": {
     type: "Isolation",
     contraction: "Balanced",
@@ -1975,8 +1955,6 @@ export const MOVEMENT_INTEL = {
     cue: "Keeping your left leg locked straight to anchor the band, drive your right knee forward toward your chest against the resistance, return slowly, and switch legs.",
     safety: "Keep hips level and spine flat as a tabletop—do not let your lower back sag or pike upward."
   },
-
-  // --- POWER, EXPLOSIVE & MOBILITY ---
   "Half-Kneeling Sprint Start (First 3 Steps)": {
     type: "Compound",
     contraction: "Concentric",
@@ -2052,18 +2030,18 @@ export const MOVEMENT_INTEL = {
   "Half-Kneeling Hip Flexor & Quad Stretch": {
     type: "Isolation",
     contraction: "Isometric",
-    muscles: "[FLEXIBILITY // DOWNSHIFT 30–45s] Iliopsoas, Rectus Femoris & Anterior Hip Capsule",
-    setup: "Kneel on a padded mat in a half-kneeling lunge with rear knee directly under your hip and front shin vertical.",
-    cue: "Tuck your tailbone under (posterior pelvic tilt) and squeeze your rear glute hard until you feel a deep stretch down the front of the rear hip. Hold with slow 4-second nasal inhales and 6-second exhales.",
-    safety: "Never hyperextend your lower back to lean forward—the stretch comes from tucking the pelvis, not overarching the lumbar spine."
+    muscles: "[FLEXIBILITY // ANTERIOR PELVIC UNLOCK 30–45s/side] Iliopsoas, Rectus Femoris & Anterior Hip Capsule",
+    setup: "Take a half-kneeling lunge stance on a folded mat with your front knee stacked over your ankle and rear knee cushioned on the floor.",
+    cue: "Tuck your tailbone under (posterior pelvic tilt) and squeeze your rear glute firmly before shifting forward just 1–2 inches until you feel a clean stretch across the front of your rear hip.",
+    safety: "Do not arch your lower back to lean forward—the pelvic tuck and glute squeeze create the stretch without lumbar compression."
   },
   "90/90 Pigeon Glute Hold": {
     type: "Isolation",
     contraction: "Isometric",
-    muscles: "[FLEXIBILITY // DOWNSHIFT 30–45s] Piriformis, Glute Max/Medius & Posterior Hip Capsule",
-    setup: "Sit on a mat with your front leg bent at 90° in front of you and your back leg bent comfortably behind you.",
-    cue: "Keep your spine long and hinge forward slightly from the hips over your front shin until you feel a deep, comfortable stretch in the outer glute. Breathe slowly through your nose for 30–45 seconds per side.",
-    safety: "Keep the front ankle flexed (toes pulled toward shin) to protect the knee joint from rotational torque."
+    muscles: "[FLEXIBILITY // POSTERIOR HIP RELEASE 30–45s/side] Piriformis, Gluteus Medius/Maximus & External Rotators",
+    setup: "Sit on the floor with your front shin bent at 90° directly in front of your torso and your back leg bent at 90° out to the side (or elevate your front shin onto a low bench/couch if hips are tight).",
+    cue: "Keep your chest tall and spine long, hinge forward from your hip crease over your front shin until you feel a deep stretch in your outer glute, and hold with slow nasal breathing.",
+    safety: "Keep your front foot flexed to protect the knee joint and hinge with a flat back rather than rounding your shoulders."
   },
   "Lat & Thoracic Bench Prayer Stretch": {
     type: "Isolation",
@@ -2076,10 +2054,10 @@ export const MOVEMENT_INTEL = {
   "Supine Hamstring Band/Strap Stretch": {
     type: "Isolation",
     contraction: "Isometric",
-    muscles: "[FLEXIBILITY // DOWNSHIFT 30–45s] Biceps Femoris, Semitendinosus & Posterior Chain",
-    setup: "Lie flat on your back with one leg extended flat on the floor and a 41\" loop band or towel looped around the arch of the opposite foot.",
-    cue: "With a soft micro-bend in the raised knee, gently draw the leg toward your torso until a moderate 6/10 hamstring stretch is felt. Hold for 30–45 seconds per leg while relaxing your shoulders into the floor.",
-    safety: "Keep both hips level on the mat and avoid pulling aggressively past mild tension."
+    muscles: "[FLEXIBILITY // PNF HAMSTRING RELEASE 30–45s/side] Hamstrings (Biceps Femoris, Semitendinosus) & Calves",
+    setup: "Lie flat on your back with one leg extended straight on the floor and loop a 41\" band (or strap/towel) around the arch of your working foot, holding both ends with relaxed shoulders.",
+    cue: "Raise the banded leg toward the ceiling until you hit mild ~7/10 tension (keeping knee softly unlocked if tight behind the knee). Press your heel gently into the band for 5 seconds (~30% effort), exhale completely, and let the leg drift closer for 25–30 seconds.",
+    safety: "Keep both hips and your lower back flat on the mat—never yank the band aggressively or lock the knee into nerve tension."
   },
   "Mini-Band Plank Kickback": {
     type: "Isolation",
@@ -2089,12 +2067,6 @@ export const MOVEMENT_INTEL = {
     cue: "Maintaining a rigid plank, squeeze your glute to lift and kick your right leg straight back 5–6 inches against the band, hold 1s, lower, and switch sides.",
     safety: "Avoid twisting your hips or arching your lower back as the leg lifts; keep pelvis parallel to the floor."
   },
-
-  // -------------------------------------------------------------
-  // EXPANDED FUNCTIONAL MOVEMENT PATTERNS (5 CATEGORIES)
-  // -------------------------------------------------------------
-
-  // --- 1. GROUND-TO-STANDING TRANSITIONS ---
   "Half Turkish Get-Up (DB/KB)": {
     type: "Compound",
     contraction: "Balanced",
@@ -2127,8 +2099,6 @@ export const MOVEMENT_INTEL = {
     cue: "Rock forward onto your lead foot, tuck your rear shin under into a lunge without touching hands to the floor, and drive up against the ascending band tension. Lower with strict control.",
     safety: "Use a light band (Blue or Green) so lateral tension never pulls your lead knee inward."
   },
-
-  // --- 2. OFFSET & RACKED CARRIES ---
   "Front-Rack DB/KB Carry (Single or Double)": {
     type: "Compound",
     contraction: "Isometric",
@@ -2161,8 +2131,6 @@ export const MOVEMENT_INTEL = {
     cue: "Hold both ends taut with dead-level shoulders and braced ribs while marching slowly in place for 25–30 seconds, then switch sides.",
     safety: "Zero leaning toward either side and zero lumbar arching under the overhead arm."
   },
-
-  // --- 3. DECELERATION & ECCENTRIC BRAKING ---
   "Snap-Downs (Athletic Braking)": {
     type: "Compound",
     contraction: "Eccentric",
@@ -2195,8 +2163,6 @@ export const MOVEMENT_INTEL = {
     cue: "Bound 1.5–2 feet laterally against the band tension onto your opposite foot and freeze in a balanced single-leg athletic stance for 2 full seconds.",
     safety: "Use a light mini-band so elastic snapback never yanks your landing knee inward."
   },
-
-  // --- 4. MULTI-PLANAR CRAWLING & QUADRUPED LOCOMOTION ---
   "Lateral Bear Crawl (Side-to-Side)": {
     type: "Compound",
     contraction: "Balanced",
@@ -2229,8 +2195,6 @@ export const MOVEMENT_INTEL = {
     cue: "Keep knees pressed outward against the mini-band while taking deliberate crab steps forward and backward with glutes engaged.",
     safety: "Keep elbows softly unlocked and chest lifted so the front of your shoulders never rounds forward."
   },
-
-  // --- 5. REACTIVE BALANCE & PERTURBATION CONTROL ---
   "Single-Leg Cable Pallof Press (Perturbation)": {
     type: "Isolation",
     contraction: "Isometric",
@@ -2263,7 +2227,6 @@ export const MOVEMENT_INTEL = {
     cue: "Create full-body isometric tension from calves to core, pull shoulders back and down, and slowly sweep your arms up overhead into 'Touchdown' as if moving through thick mud. Exhale and reverse slowly back to Diamond Cutter.",
     safety: "Keep continuous nasal breathing throughout the isometric squeeze—never hold your breath or flare your lower ribs as your arms reach overhead."
   },
-
   "DDP Broken Table (Crunch & Isometric Extension)": {
     type: "Isolation",
     contraction: "Isometric",
@@ -2272,7 +2235,6 @@ export const MOVEMENT_INTEL = {
     cue: "Extend your right arm forward and left leg straight back while flexing every muscle in both limbs. Pause 2s, pull elbow and knee tightly together underneath your torso with a strong exhale, and re-extend under tension.",
     safety: "Keep your hips level with the floor—do not arch your lower back or kick your heel above hip height."
   },
-
   "DDP Twisting Lunge to Warrior Flow": {
     type: "Compound",
     contraction: "Isometric",
@@ -2281,7 +2243,6 @@ export const MOVEMENT_INTEL = {
     cue: "Sink your hips squarely downward while sweeping arms overhead into Warrior, then place your opposite hand inside your front foot (or twist your torso toward your lead thigh) while reaching your top arm to the ceiling.",
     safety: "Keep your front knee tracking straight over your second toe—rotate strictly through your upper back rather than twisting your pelvis or lower back."
   },
-
   "DDP Cobra / Upward Dog to Safety Zone": {
     type: "Isolation",
     contraction: "Isometric",
@@ -2290,7 +2251,6 @@ export const MOVEMENT_INTEL = {
     cue: "Press through your palms to lift your chest smoothly into Cobra/Upward Dog with shoulders pulled away from your ears for 2 slow breaths, then push your hips straight back onto your heels into Safety Zone (Child's Pose) with arms reached long.",
     safety: "Keep glutes lightly engaged during Cobra to protect your lumbar spine; only lift as high as feels smooth and pinch-free."
   },
-
   "DDP Slow-Burn Push-Up (3–5s Eccentric Count)": {
     type: "Compound",
     contraction: "Eccentric",
@@ -2299,7 +2259,6 @@ export const MOVEMENT_INTEL = {
     cue: "Engage full-body Dynamic Resistance and lower your chest toward the floor over a strict 3-to-5-second count with elbows tucked at ~45°. Hover 1 inch off the mat for 1 second, then press smoothly back to lockout.",
     safety: "Keep your body in a rigid straight line from head to heels—do not let your hips sag or your neck jut forward."
   },
-
   "DDP Can Opener / Pinfall Stretch": {
     type: "Isolation",
     contraction: "Isometric",
@@ -2316,7 +2275,6 @@ export const MOVEMENT_INTEL = {
     cue: "Keep both hands planted on the support, straighten one leg fully while bending the opposite knee forward, pause 1 second in the gentle hamstring stretch, then smoothly switch legs in an alternating pedaling rhythm.",
     safety: "Keep knee bend soft enough that your palms stay firmly planted without rounding your lower back or forcing past the ~80% pull threshold."
   },
-
   "Bent-Knee Standing Ragdoll Decompression": {
     type: "Isolation",
     contraction: "Isometric",
@@ -2324,51 +2282,6 @@ export const MOVEMENT_INTEL = {
     setup: "Stand with feet hip-width apart and knees bent generously (20°–30°). Hinge forward at the hips until your lower ribs and belly rest lightly on top of your thighs.",
     cue: "Let your head, neck, and arms hang completely heavy toward the floor (or hold opposite elbows). Breathe deeply into your lower back ribs for 30–45 seconds, letting gravity decompress your spine.",
     safety: "Keep knees bent enough that there is zero sharp pull behind the knees—rise slowly by walking your hands up your thighs so you don't get lightheaded."
-  },
-
-  "Jefferson Curl (Bodyweight / Light DB)": {
-    type: "Isolation",
-    contraction: "Eccentric",
-    muscles: "[MOBILITY // SEGMENTAL SPINE 5–8r] Spinal Erectors, Multifidus, Thoracolumbar Fascia & Hamstrings",
-    setup: "Stand tall on flat floor (or a low step once flexible) with feet hip-width apart and knees softly unlocked or straight, holding bodyweight or a very light dumbbell (5–15 lbs) in front of your thighs.",
-    cue: "Tuck your chin tightly to your chest and peel your spine downward ONE vertebra at a time (neck, upper back, mid-back, lower back) over 5 seconds. Pause 2s at your comfortable end-range, then tuck your tailbone under and stack each vertebra back up.",
-    safety: "Keep load ultra-light (never exceed 15–20 lbs) and stop at smooth muscular tension—never force into sharp lower-back pinching or behind-the-knee nerve zing."
-  },
-
-  "41\" Loop Band Jefferson Curl": {
-    type: "Isolation",
-    contraction: "Eccentric",
-    muscles: "[MOBILITY // SEGMENTAL SPINE 6–8r] Spinal Erectors, Multifidus & Posterior Chain",
-    setup: "Stand hip-width on the bottom of a light 41\" loop band (Blue or Green) and hold the top loop with both hands at thigh height.",
-    cue: "Tuck chin to chest and roll down one spinal segment at a time over 5 seconds as band tension decreases, then tuck your pelvis and unroll vertebra by vertebra against light ascending band resistance.",
-    safety: "Use only a light band (Blue or Green) so top-end tension never yanks your shoulders or compresses your lumbar spine."
-  },
-
-  "Supine Hamstring Band/Strap Stretch": {
-    type: "Isolation",
-    contraction: "Isometric",
-    muscles: "[FLEXIBILITY // PNF HAMSTRING RELEASE 30–45s/side] Hamstrings (Biceps Femoris, Semitendinosus) & Calves",
-    setup: "Lie flat on your back with one leg extended straight on the floor and loop a 41\" band (or strap/towel) around the arch of your working foot, holding both ends with relaxed shoulders.",
-    cue: "Raise the banded leg toward the ceiling until you hit mild ~7/10 tension (keeping knee softly unlocked if tight behind the knee). Press your heel gently into the band for 5 seconds (~30% effort), exhale completely, and let the leg drift closer for 25–30 seconds.",
-    safety: "Keep both hips and your lower back flat on the mat—never yank the band aggressively or lock the knee into nerve tension."
-  },
-
-  "Half-Kneeling Hip Flexor & Quad Stretch": {
-    type: "Isolation",
-    contraction: "Isometric",
-    muscles: "[FLEXIBILITY // ANTERIOR PELVIC UNLOCK 30–45s/side] Iliopsoas, Rectus Femoris & Anterior Hip Capsule",
-    setup: "Take a half-kneeling lunge stance on a folded mat with your front knee stacked over your ankle and rear knee cushioned on the floor.",
-    cue: "Tuck your tailbone under (posterior pelvic tilt) and squeeze your rear glute firmly before shifting forward just 1–2 inches until you feel a clean stretch across the front of your rear hip.",
-    safety: "Do not arch your lower back to lean forward—the pelvic tuck and glute squeeze create the stretch without lumbar compression."
-  },
-
-  "90/90 Pigeon Glute Hold": {
-    type: "Isolation",
-    contraction: "Isometric",
-    muscles: "[FLEXIBILITY // POSTERIOR HIP RELEASE 30–45s/side] Piriformis, Gluteus Medius/Maximus & External Rotators",
-    setup: "Sit on the floor with your front shin bent at 90° directly in front of your torso and your back leg bent at 90° out to the side (or elevate your front shin onto a low bench/couch if hips are tight).",
-    cue: "Keep your chest tall and spine long, hinge forward from your hip crease over your front shin until you feel a deep stretch in your outer glute, and hold with slow nasal breathing.",
-    safety: "Keep your front foot flexed to protect the knee joint and hinge with a flat back rather than rounding your shoulders."
   },
   "Mid-Anchor Band Pallof Figure-8 Trace": {
     type: "Isolation",
