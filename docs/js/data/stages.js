@@ -39,8 +39,8 @@ export const STAGES = {
         alts: [
           "Chest-Supported Dumbbell Row",
           "Elevated DB/KB Gorilla Row",
-          "Cybex Eagle High Row (Chest Supported)",
-          "Cybex Eagle Single-Arm Iso-Lateral High Row",
+          "Cybex Eagle Seated Row (Chest Supported)",
+          "Cybex Eagle Single-Arm Iso-Lateral Seated Row",
           "Bravo Half-Kneeling Single-Arm Cable Row",
           "Bravo Standing Cable Straight-Arm Pullover",
           "Bravo Dual-Cable Row (Mid-Height)",
@@ -57,9 +57,9 @@ export const STAGES = {
         alts: [
           "Neutral-Grip DB Floor Press",
           "Bravo Dual-Cable Chest Press",
+          "Bravo Single-Arm Cable Chest Press",
           "Incline DB Bench Press (30°)",
           "Cybex Eagle Overhead Shoulder Press",
-          "Cybex Eagle Single-Arm Iso-Lateral Chest Press",
           "Seated Floor DB Z-Press",
           "Incline Push-Up (Hands on Bench)",
           "Tempo Push-Up (3-0-1 Pause)"
@@ -191,7 +191,7 @@ export const STAGES = {
           "Goblet Squat (Tempo 3-0-1)",
           "Goblet Cossack Squat (Lateral Squat)",
           "Bodyweight / Goblet Tactical Get-Up",
-  "Snap-Downs (Athletic Braking)",
+          "Snap-Downs (Athletic Braking)",
           "Split-Squat with Thoracic Rotation (No Bench)",
           "Half-Kneeling Sprint Start (First 3 Steps)",
           "DDP Twisting Lunge to Warrior Flow",
@@ -206,9 +206,9 @@ export const STAGES = {
         alts: [
           "Lat Pulldown (Neutral/Mag-Grip)",
           "Single-Arm Iso-Lateral Pulldown",
-          "Cybex Eagle High Row (Chest Supported)",
+          "Cybex Eagle Seated Row (Chest Supported)",
           "Bravo Standing Cable Straight-Arm Pullover",
-          "Cybex Eagle Single-Arm Iso-Lateral High Row",
+          "Cybex Eagle Single-Arm Iso-Lateral Seated Row",
           "Bravo Dual-Cable Pulldown",
           "Half-Kneeling Single-Arm Pulldown",
           "Chest-Supported Dumbbell Row",
@@ -245,9 +245,9 @@ export const STAGES = {
           "Cable Pallof Press",
           "Bear Crawl (Forward & Reverse Paced)",
           "Front-Rack DB/KB Carry (Single or Double)",
-  "Mixed Carry (Overhead + Suitcase)",
-  "Lateral Bear Crawl (Side-to-Side)",
-  "Crab Walk / Reverse Table-Top Reach",
+          "Mixed Carry (Overhead + Suitcase)",
+          "Lateral Bear Crawl (Side-to-Side)",
+          "Crab Walk / Reverse Table-Top Reach",
           "March in Place (Strict High Knees 45s)"
         ]
       }
@@ -276,10 +276,10 @@ export const STAGES = {
           "Weighted / Bodyweight Russian Twist",
           "Split-Squat with Thoracic Rotation (No Bench)",
           "Half Turkish Get-Up (DB/KB)",
-  "Front-Rack DB/KB Carry (Single or Double)",
-  "Mixed Carry (Overhead + Suitcase)",
-  "Single-Leg Cable Pallof Press (Perturbation)",
-  "Cable Pallof Press with Figure-8 Trace",
+          "Front-Rack DB/KB Carry (Single or Double)",
+          "Mixed Carry (Overhead + Suitcase)",
+          "Single-Leg Cable Pallof Press (Perturbation)",
+          "Cable Pallof Press with Figure-8 Trace",
           "Tall-Kneeling Pallof Hold (20s)"
         ]
       },
@@ -293,7 +293,7 @@ export const STAGES = {
           "Bravo Kneeling Cable Crunch",
           "Med Ball Deadbug Compression (8-12 lbs)",
           "DB Spellcaster (Rotational Swing)",
-  "Weighted / Bodyweight Russian Twist",
+          "Weighted / Bodyweight Russian Twist",
           "DDP Broken Table (Crunch & Isometric Extension)",
           "Hollow Body Isometric Hold (30s)"
         ]
@@ -311,10 +311,10 @@ export const STAGES = {
           "Seated Floor DB Z-Press",
           "March in Place (Strict High Knees 45s)",
           "Half Turkish Get-Up (DB/KB)",
-  "Front-Rack DB/KB Carry (Single or Double)",
-  "Mixed Carry (Overhead + Suitcase)",
-  "Single-Leg Cable Pallof Press (Perturbation)",
-  "Cable Pallof Press with Figure-8 Trace",
+          "Front-Rack DB/KB Carry (Single or Double)",
+          "Mixed Carry (Overhead + Suitcase)",
+          "Single-Leg Cable Pallof Press (Perturbation)",
+          "Cable Pallof Press with Figure-8 Trace",
           "Bear Crawl (Forward & Reverse Paced)"
         ]
       },
@@ -338,8 +338,6 @@ export const STAGES = {
       }
     ]
   },
-  // docs/js/data/stages.js
-
   DAY_E: {
     id: "DAY_E",
     name: "Hypertrophy & Heavy Tension",
@@ -367,22 +365,22 @@ export const STAGES = {
           "Goblet Cossack Squat (Lateral Squat)",
           "Bodyweight Squat / TRX Squat",
           "Broad Jump to Soft Stick",
-  "Med Ball Overhead Slam",
+          "Med Ball Overhead Slam",
           "Supported Reverse Lunge (Rack/Wall)"
         ]
       },
       {
         slot: "E2",
         target: "3x6-8",
-        primary: "Bravo Dual-Cable Chest Press",
-        defaultLoad: 125,
+        primary: "Incline DB Bench Press (30°)",
+        defaultLoad: 65,
         alts: [
+          "Incline DB Bench Press (30°)",
           "Bravo Dual-Cable Chest Press",
+          "Bravo Single-Arm Cable Chest Press",
           "Cybex Eagle Pec Fly (Machine)",
-          "Cybex Eagle Single-Arm Iso-Lateral Chest Press",
           "Bravo Cable Overhead Tricep Extension",
           "Seated Floor DB Z-Press",
-          "Incline DB Bench Press (30°)",
           "Neutral-Grip DB Floor Press",
           "DB Lateral Raise (Scapular Plane)",
           "DB Front-to-Lateral Raise Combo",
@@ -412,11 +410,11 @@ export const STAGES = {
       {
         slot: "E4",
         target: "3x8-10",
-        primary: "Cybex Eagle High Row (Chest Supported)",
+        primary: "Cybex Eagle Seated Row (Chest Supported)",
         defaultLoad: 120,
         alts: [
-          "Cybex Eagle High Row (Chest Supported)",
-          "Cybex Eagle Single-Arm Iso-Lateral High Row",
+          "Cybex Eagle Seated Row (Chest Supported)",
+          "Cybex Eagle Single-Arm Iso-Lateral Seated Row",
           "Bravo Half-Kneeling Single-Arm Cable Row",
           "Bravo Standing Cable Straight-Arm Pullover",
           "Bravo Behind-the-Back Cable Shrug",
@@ -430,14 +428,12 @@ export const STAGES = {
           "Doorframe Row (Single-Arm Strict Pause)",
           "Prone Scapular Y-T-W Raises"
         ]
-      },
+      }
     ]
   },
-
   DAY_F: {
     id: "DAY_F",
     name: "Joint Sparing & Deload Recon",
-    // --- Inside DAY_F (Joint Sparing & Deload Recon) ---
     prehab: "Prehab: Posterior Chain & Spine Unlock (Elephant Walks → Jefferson Curls → Hip Flexor Stretch)",
     prehabDetails: [
       {
@@ -472,7 +468,7 @@ export const STAGES = {
           "DB Bulgarian Split-Squat Bottom Isometric Hold (30s/side)",
           "Bodyweight Squat / TRX Squat",
           "90/90 Hip Switches (Active End-Range)",
-  "Cossack / Side Lunge Flow (Assisted)",
+          "Cossack / Side Lunge Flow (Assisted)",
           "DDP Twisting Lunge to Warrior Flow",
           "Elephant Walks (Alternating Knee-Bend Forward Fold)",
           "Tibialis Wall Raises"
@@ -513,7 +509,7 @@ export const STAGES = {
           "DB Lateral Raise (Scapular Plane)",
           "DB Front-to-Lateral Raise Combo",
           "Band Shoulder Dislocates",
-  "Wall Slides / Thoracic Open-Book Rotations",
+          "Wall Slides / Thoracic Open-Book Rotations",
           "DDP Diamond Cutter to Touchdown",
           "Prone Scapular Y-T-W Raises"
         ]
@@ -529,15 +525,14 @@ export const STAGES = {
           "Cable Pull-Through (Bravo Low Pulley)",
           "Bravo Anti-Extension Overhead Hold",
           "Lat & Thoracic Bench Prayer Stretch",
-  "Half-Kneeling Hip Flexor & Quad Stretch",
+          "Half-Kneeling Hip Flexor & Quad Stretch",
           "Jefferson Curl (Bodyweight / Light DB)",
-  "DB / Low-Anchor Oblique Side Bend (Controlled)",
+          "DB / Low-Anchor Oblique Side Bend (Controlled)",
           "DDP Cobra / Upward Dog to Safety Zone",
-  "DDP Can Opener / Pinfall Stretch",
-          "Jefferson Curl (Bodyweight / Light DB)",
-  "Supine Hamstring Band/Strap Stretch",
-  "90/90 Pigeon Glute Hold",
-  "Bent-Knee Standing Ragdoll Decompression",
+          "DDP Can Opener / Pinfall Stretch",
+          "Supine Hamstring Band/Strap Stretch",
+          "90/90 Pigeon Glute Hold",
+          "Bent-Knee Standing Ragdoll Decompression",
           "Tall-Kneeling Pallof Hold (20s)",
           "Hollow Body Isometric Hold (30s)"
         ]
@@ -650,7 +645,7 @@ export const STAGES = {
           "Bodyweight Single-Leg RDL (Wall Supported)"
         ]
       },
-    {
+      {
         slot: "H3",
         target: "3x45s Time-Under-Tension",
         primary: "Lat Pulldown (Neutral/Mag-Grip)",
@@ -661,7 +656,7 @@ export const STAGES = {
           "Bravo Dual-Cable Row (Mid-Height)",
           "Chest-Supported Dumbbell Row",
           "Elevated DB/KB Gorilla Row",
-          "Cybex Eagle High Row (Chest Supported)",
+          "Cybex Eagle Seated Row (Chest Supported)",
           "Doorframe Row (Single-Arm Strict Pause)",
           "Lateral Bear Crawl (Side-to-Side)",
           "Crab Walk / Reverse Table-Top Reach",
@@ -734,12 +729,12 @@ export const STAGES = {
           "Bird-Dogs (Strict 5s Hold)",
           "Deadbugs (Wall Press)",
           "Twisting Leg Raise (Floor / Bench)",
-  "Weighted / Bodyweight Russian Twist",
+          "Weighted / Bodyweight Russian Twist",
           "Lateral Bear Crawl (Side-to-Side)",
           "Crab Walk / Reverse Table-Top Reach",
           "DDP Broken Table (Crunch & Isometric Extension)",
           "Elephant Walks (Alternating Knee-Bend Forward Fold)",
-  "Bent-Knee Standing Ragdoll Decompression",
+          "Bent-Knee Standing Ragdoll Decompression",
           "Prone Scapular Y-T-W Raises"
         ]
       },
@@ -752,7 +747,7 @@ export const STAGES = {
           "Tall-Kneeling Pallof Hold (20s)",
           "McGill Curl-Up (Strict Pause)",
           "Twisting Leg Raise (Floor / Bench)",
-  "Weighted / Bodyweight Russian Twist",
+          "Weighted / Bodyweight Russian Twist",
           "Single-Leg Cable Pallof Press (Perturbation)",
           "Cable Pallof Press with Figure-8 Trace",
           "Hollow Body Isometric Hold (30s)"
@@ -763,7 +758,6 @@ export const STAGES = {
   DAY_J: {
     id: "DAY_J",
     name: "Sonic Chaos // Athletic Agility, Mobility & Flexibility",
-    // --- Inside DAY_J (Sonic Chaos // Athletic Agility, Mobility & Flexibility) ---
     prehab: "Prehab: Posterior Chain & Spine Unlock (Elephant Walks → Jefferson Curls → Hip Flexor Stretch)",
     prehabDetails: [
       {
@@ -793,7 +787,7 @@ export const STAGES = {
           "Med Ball Overhead Slam",
           "Broad Jump to Soft Stick",
           "Goblet Cossack Squat (Lateral Squat)",
-  "Split-Squat with Thoracic Rotation (No Bench)",
+          "Split-Squat with Thoracic Rotation (No Bench)",
           "Snap-Downs (Athletic Braking)",
           "Lateral Bound to Single-Leg Stick (Low-Amplitude)",
           "Seated-to-Standing Box Jump (Dead-Stop)"
@@ -809,7 +803,7 @@ export const STAGES = {
           "Med Ball Rotational Wall Chest Pass",
           "Dynamic Banded Rotational Punch",
           "Lateral Bear Crawl (Side-to-Side)",
-"Crab Walk / Reverse Table-Top Reach",
+          "Crab Walk / Reverse Table-Top Reach",
           "Low-Impact Shadow Boxing Flow (Zone 2)"
         ]
       },
@@ -823,16 +817,15 @@ export const STAGES = {
           "Bodyweight Rotational Windmills (Paced)",
           "Cossack / Side Lunge Flow (Assisted)",
           "Goblet Cossack Squat (Lateral Squat)",
-  "Split-Squat with Thoracic Rotation (No Bench)",
+          "Split-Squat with Thoracic Rotation (No Bench)",
           "Half Turkish Get-Up (DB/KB)",
-"Bodyweight / Goblet Tactical Get-Up",
-"Single-Leg Cable Pallof Press (Perturbation)",
+          "Bodyweight / Goblet Tactical Get-Up",
+          "Single-Leg Cable Pallof Press (Perturbation)",
           "Jefferson Curl (Bodyweight / Light DB)",
-  "DB / Low-Anchor Oblique Side Bend (Controlled)",
+          "DB / Low-Anchor Oblique Side Bend (Controlled)",
           "DDP Diamond Cutter to Touchdown",
-  "DDP Twisting Lunge to Warrior Flow",
+          "DDP Twisting Lunge to Warrior Flow",
           "Elephant Walks (Alternating Knee-Bend Forward Fold)",
-  "Jefferson Curl (Bodyweight / Light DB)",
           "Band Shoulder Dislocates"
         ]
       },
@@ -846,7 +839,7 @@ export const STAGES = {
           "90/90 Pigeon Glute Hold",
           "Lat & Thoracic Bench Prayer Stretch",
           "DDP Cobra / Upward Dog to Safety Zone",
-  "DDP Can Opener / Pinfall Stretch",
+          "DDP Can Opener / Pinfall Stretch",
           "Bent-Knee Standing Ragdoll Decompression",
           "Supine Hamstring Band/Strap Stretch"
         ]
@@ -873,7 +866,7 @@ export const STAGES = {
           "Heavy Banded Spanish Squat",
           "DB Bulgarian Split-Squat Bottom Isometric Hold (30s/side)",
           "Bodyweight Single-Leg RDL (Wall Supported)",
-      "Single-Leg Box Squat (Strict 3s Pause)",
+          "Single-Leg Box Squat (Strict 3s Pause)",
           "Banded Terminal Knee Extension (TKE)"
         ]
       },
@@ -887,8 +880,8 @@ export const STAGES = {
           "Single-Leg Glute Bridge Isometric Hold (30s/side)",
           "Cybex Eagle Leg Curl (2-Up / 1-Down Eccentric)",
           "Cybex Eagle Hip Abduction (Lean-Forward Upper Glute)",
-      "Mini-Band Lateral Monster Walk",
-      "Copenhagen Side Plank Hold (Bent-Knee 20-30s)",
+          "Mini-Band Lateral Monster Walk",
+          "Copenhagen Side Plank Hold (Bent-Knee 20-30s)",
           "DDP Broken Table (Crunch & Isometric Extension)",
           "Bodyweight Single-Leg RDL (Strict 5s Eccentric)"
         ]
@@ -903,7 +896,7 @@ export const STAGES = {
           "Tibialis Wall Raises",
           "Cybex Eagle Leg Press Calf Raise",
           "Single-Leg Balance & Foot-Tripod Hold (30s/side)",
-      "Single-Arm Banded Suitcase Isometric March",
+          "Single-Arm Banded Suitcase Isometric March",
           "41\" Loop Band Seated Calf Extension"
         ]
       },
@@ -917,7 +910,7 @@ export const STAGES = {
           "Prone Scapular Y-T-W Raises",
           "Seated DB Wrist Curl & Reverse Wrist Curl Superset",
           "Serratus Wall Slide with Mini-Band",
-      "4-Way Isometric Neck Stabilization",
+          "4-Way Isometric Neck Stabilization",
           "Bravo Low-Cable Reverse Curl (Pronated Forearms)"
         ]
       }
@@ -979,7 +972,7 @@ export const STAGES = {
           "Elevated DB/KB Gorilla Row",
           "Rower 500m Apex Sprint (Sub-1:45 Pace)",
           "Farmer's Carries (Dual DB/KB - Max Distance)",
-          "Cybex Eagle High Row (Chest Supported)",
+          "Cybex Eagle Seated Row (Chest Supported)",
           "Lat Pulldown (Neutral/Mag-Grip)",
           "Single-Arm Iso-Lateral Pulldown",
           "Doorframe Row (Single-Arm 3s Pause)"
@@ -1012,12 +1005,12 @@ export const STAGES = {
       {
         slot: "Y2",
         target: "AMRAP @ 70%",
-        primary: "Bravo Dual-Cable Chest Press",
-        defaultLoad: 100,
+        primary: "Incline DB Bench Press (30°)",
+        defaultLoad: 55,
         alts: [
+          "Incline DB Bench Press (30°)",
           "Bravo Dual-Cable Chest Press",
           "Neutral-Grip DB Floor Press",
-          "Incline DB Bench Press (30°)",
           "Incline Push-Up (Hands on Bench - AMRAP)"
         ]
       },
@@ -1029,7 +1022,7 @@ export const STAGES = {
         alts: [
           "Lat Pulldown (Neutral/Mag-Grip)",
           "Chest-Supported Dumbbell Row",
-          "Cybex Eagle High Row (Chest Supported)",
+          "Cybex Eagle Seated Row (Chest Supported)",
           "Doorframe Row (Single-Arm AMRAP)"
         ]
       },
