@@ -56,7 +56,7 @@ export const STAGES = {
         defaultLoad: 60,
         alts: [
           "Neutral-Grip DB Floor Press",
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Incline DB Bench Press (30°)",
           "Cybex Eagle Overhead Shoulder Press",
           "Cybex Eagle Single-Arm Iso-Lateral Chest Press",
@@ -115,7 +115,7 @@ export const STAGES = {
         alts: [
           "Half-Kneeling Landmine Press",
           "Cybex Eagle Overhead Shoulder Press",
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Bravo Half-Kneeling Cable Press",
           "Bravo Cable Lateral Raise (Cross-Body)",
           "Bravo Incline Cable Y-Raise",
@@ -224,7 +224,7 @@ export const STAGES = {
         defaultLoad: 65,
         alts: [
           "Incline DB Bench Press (30°)",
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Cybex Eagle Pec Fly (Machine)",
           "Neutral-Grip DB Floor Press",
           "Incline Push-Up (Hands on Bench)",
@@ -374,10 +374,10 @@ export const STAGES = {
       {
         slot: "E2",
         target: "3x6-8",
-        primary: "Cybex Eagle Converging Chest Press",
+        primary: "Bravo Dual-Cable Chest Press",
         defaultLoad: 125,
         alts: [
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Cybex Eagle Pec Fly (Machine)",
           "Cybex Eagle Single-Arm Iso-Lateral Chest Press",
           "Bravo Cable Overhead Tricep Extension",
@@ -964,7 +964,7 @@ export const STAGES = {
         defaultLoad: 60,
         alts: [
           "Neutral-Grip DB Floor Press",
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Incline DB Bench Press (30°)",
           "Feet-Elevated Decline Push-Up (Strict 1s Pause)"
         ]
@@ -1012,10 +1012,10 @@ export const STAGES = {
       {
         slot: "Y2",
         target: "AMRAP @ 70%",
-        primary: "Cybex Eagle Converging Chest Press",
+        primary: "Bravo Dual-Cable Chest Press",
         defaultLoad: 100,
         alts: [
-          "Cybex Eagle Converging Chest Press",
+          "Bravo Dual-Cable Chest Press",
           "Neutral-Grip DB Floor Press",
           "Incline DB Bench Press (30°)",
           "Incline Push-Up (Hands on Bench - AMRAP)"
